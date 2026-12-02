@@ -1,5 +1,22 @@
 {
- "assets": {},
+ "assets": {
+  "3d-wendigo-scene": "46b997dae73048b2a817448ae332dea87230e9a1",
+  "aberration-bot-00": "b9e8904de70929e5bab28f2b5242c30c6139d97a",
+  "alien-artifacts": "0871ab3550493da358d6523f4f209a390ae3b162",
+  "ancient-abandoned-teleporter": "259430c798cbf5fb8f9f31c0bd60030a6f6de045",
+  "armored-robot": "2f39ce00e4090b956cd1e080d8a63d24645efdbb",
+  "astronaut-ideas": "6af2e0803fc055c51c0038d69b1cdbf5a7d89de3",
+  "astronauts-ideas": "a226563a06f4c2daf622a1724ed404a358de9c0f",
+  "astronauts-silhouettes": "3dce3965872653c4d76f6ca48d26ca2bdc1f5269",
+  "bakery-environment-0": "8db1ea9a5fe0ca0fc91e91d0763e9120e3c71901",
+  "bibot": "5354140fb06137899881a740c8a42dc176f45a48",
+  "black-widow-ships": "e77ceeca96342a5708663259d67ac462cfaaebdf",
+  "broken-statue-shrine": "f5a1ee3fcf22c3ee7643a9971c0b3527df53a3f8",
+  "srgb-unit": "e053dfe10011b0f13beed3d511606c6b11dc23c1",
+  "vampire-girl-being-strangled": "7b4f2b89c0e84a63c8614cf6b54241be1d496c1c",
+  "vycer-m32-spaceship-concept": "1e651386280aaba51bad3defbb95b5496ec4b2ab",
+  "what-does-an-alpha-strike-look-like": "c625e71061bbc8ecd8c7c8698cb2333667b976a3"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
